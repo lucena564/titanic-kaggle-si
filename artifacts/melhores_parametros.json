@@ -1,0 +1,15 @@
+{
+  "run": 4,
+  "hidden_layer_sizes": [
+    128,
+    64
+  ],
+  "activation": "relu",
+  "learning_rate_init": 0.0005,
+  "alpha": 0.0001,
+  "solver": "adam",
+  "val_accuracy": 0.8609865470852018,
+  "val_precision": 0.8481012658227848,
+  "val_recall": 0.7790697674418605,
+  "val_f1": 0.8121212121212121
+}
